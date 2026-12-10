@@ -1,4 +1,4 @@
-FROM node:26.14.0
+FROM node:26.15.0
 LABEL authors="swaggeroo"
 
 EXPOSE 3000
